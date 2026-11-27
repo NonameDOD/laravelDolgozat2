@@ -18,7 +18,7 @@ class CoverFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'description'=> fake()->sentence()
         ];
     }
 }

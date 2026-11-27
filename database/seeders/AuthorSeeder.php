@@ -2,6 +2,9 @@
 
 namespace Database\Seeders;
 
+use App\Models\Author;
+use App\Models\Book;
+use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
@@ -12,6 +15,9 @@ class AuthorSeeder extends Seeder
      */
     public function run(): void
     {
-        //
+        Author::factory()->create([
+            'user_id' => User::factory()->create()->id,
+            'book_id' => Book::factory()->create()->id,
+        ]);
     }
 }
